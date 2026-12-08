@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Интерактивная карточка профиля</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <div class="profile-card" id="profileCard">
+
+        <!-- Фото профиля -->
+        <img id="avatar" src="images/avatar1.jpg" alt="Фото профиля" class="avatar">
+
+        <h2 id="username">Екатерина</h2>
+        <p id="bio">Я учусь на web-разработчика.</p>
+        <div id="hobbies" class="hidden">
+            <p>Мои хобби:</p>
+            <ul>
+                <li>Танцы</li>
+                <li>Чтение</li>
+                <li>Сап-боардинг</li>
+            </ul>
+        </div>
+
+        <!-- Поле ввода нового имени -->
+        <input type="text" id="nameInput" placeholder="Введите новое имя">
+
+        <!-- Кнопки управления -->
+        <button id="changeNameBtn" title="Применить имя из поля ввода">Изменить имя</button>
+        <button id="changeAvatarBtn" title="Сменить фото профиля">Сменить фото</button>
+        <button id="toggleBioBtn" title="Скрыть или показать биографию">Скрыть биографию</button>
+        <button id="toggleHobbiesBtn" title="Показать или скрыть хобби">Показать хобби</button>
+        <button id="themeBtn" title="Переключить тему страницы">Тёмная тема</button>
+
+        <!-- Блок с лайками -->
+        <p>Лайки: <span id="likes">0</span></p>
+        <button id="likeBtn" class="like" title="Поставить лайк">Поставить лайк</button>
+
+        <!-- Кнопка сброса -->
+        <button id="resetBtn" title="Сбросить имя и лайки">Сбросить всё</button>
+
+    </div>
+</body>
+</html>
